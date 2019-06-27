@@ -56,3 +56,17 @@ Database Schema
 * `server_id` references `servers`
 * `user_id` references `users`
 * index on `[user_id, server_id], unique: true`
+
+`invites`
+-----
+| column name       | data type | details                   |
+| ----------------- |:---------:| ------------------------- |
+| `id`              | integer   | not null, primary key     |
+| `server_id`       | integer   | not null, foreign key     |
+| `url`             | string    | not null, indexed, unique |
+| `expired`         | boolean   | not null, default: false  |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
+* `server_id` references `servers`
+* index on `url, unique: true`
