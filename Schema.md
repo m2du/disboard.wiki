@@ -3,7 +3,7 @@ Database Schema
 `users`
 -----
 | column name       | data type | details                   |
-| ----------------- |:---------:| ------------------------- |
+|:----------------- |:---------:|:------------------------- |
 | `id`              | integer   | not null, primary key     |
 | `email`           | string    | not null, indexed, unique |
 | `username`        | string    | not null                  |
@@ -20,7 +20,7 @@ Database Schema
 `servers`
 -----
 | column name          | data type | details                   |
-| -------------------- |:---------:| ------------------------- |
+|:-------------------- |:---------:|:------------------------- |
 | `id`                 | integer   | not null, primary key     |
 | `name`               | string    | not null, indexed, unique |
 | `owner_id`           | integer   | not null                  |
@@ -48,7 +48,7 @@ Database Schema
 `memberships`
 -----
 | column name       | data type | details                   |
-| ----------------- |:---------:| ------------------------- |
+|:----------------- |:---------:|:------------------------- |
 | `id`              | integer   | not null, primary key     |
 | `server_id`       | integer   | not null, foreign key     |
 | `user_id`         | integer   | not null, foreign key     |
@@ -62,7 +62,7 @@ Database Schema
 `invites`
 -----
 | column name       | data type | details                   |
-| ----------------- |:---------:| ------------------------- |
+|:----------------- |:---------:|:------------------------- |
 | `id`              | integer   | not null, primary key     |
 | `server_id`       | integer   | not null, foreign key     |
 | `url`             | string    | not null, indexed, unique |
