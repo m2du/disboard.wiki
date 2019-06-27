@@ -19,15 +19,17 @@ Database Schema
 
 `servers`
 -----
-| column name       | data type | details                   |
-| ----------------- |:---------:| ------------------------- |
-| `id`              | integer   | not null, primary key     |
-| `name`            | string    | not null, indexed, unique |
-| `owner_id`        | integer   | not null                  |
-| `created_at`      | datetime  | not null                  |
-| `updated_at`      | datetime  | not null                  |
+| column name          | data type | details                   |
+| -------------------- |:---------:| ------------------------- |
+| `id`                 | integer   | not null, primary key     |
+| `name`               | string    | not null, indexed, unique |
+| `owner_id`           | integer   | not null                  |
+| `default_channel_id` | integer   | not null, foreign key     |
+| `created_at`         | datetime  | not null                  |
+| `updated_at`         | datetime  | not null                  |
 
 * `owner_id` references `users`
+* `default_channel_id` references `channels`
 * index on `name, unique: true`
 
 `channels`
