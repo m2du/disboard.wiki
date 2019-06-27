@@ -17,21 +17,6 @@ Database Schema
 * index on `[username, tag], unique: true`
 * index on `session_token, unique: true`
 
-`servers`
------
-| column name          | data type | details                   |
-|:-------------------- |:---------:|:------------------------- |
-| `id`                 | integer   | not null, primary key     |
-| `name`               | string    | not null, indexed, unique |
-| `owner_id`           | integer   | not null                  |
-| `default_channel_id` | integer   | not null, foreign key     |
-| `created_at`         | datetime  | not null                  |
-| `updated_at`         | datetime  | not null                  |
-
-* `owner_id` references `users`
-* `default_channel_id` references `channels`
-* index on `name, unique: true`
-
 `channels`
 -----
 | column name       | data type | details                   |
@@ -44,6 +29,19 @@ Database Schema
 
 * `server_id` references `servers`
 * index on `[server_id, name], unique: true`
+
+`servers`
+-----
+| column name          | data type | details                   |
+|:-------------------- |:---------:|:------------------------- |
+| `id`                 | integer   | not null, primary key     |
+| `name`               | string    | not null, indexed, unique |
+| `owner_id`           | integer   | not null                  |
+| `created_at`         | datetime  | not null                  |
+| `updated_at`         | datetime  | not null                  |
+
+* `owner_id` references `users`
+* index on `name, unique: true`
 
 `memberships`
 -----
