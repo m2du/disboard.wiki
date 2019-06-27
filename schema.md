@@ -30,6 +30,21 @@ Database Schema
 * `owner_id` references `users`
 * index on `name, unique: true`
 
+`private_servers`
+-----
+| column name          | data type | details                   |
+|:-------------------- |:---------:|:------------------------- |
+| `id`                 | integer   | not null, primary key     |
+| `user1_id`           | string    | not null, foreign key     |
+| `user2_id`           | integer   | not null, foreigh key     |
+| `created_at`         | datetime  | not null                  |
+| `updated_at`         | datetime  | not null                  |
+
+* `user1_id` references `users`
+* `user2_id` references `users`
+* index on `[user1_id, user2_id], unique: true`
+* index on `[user2_id]`
+
 `channels`
 -----
 | column name       | data type | details                   |
@@ -42,6 +57,19 @@ Database Schema
 
 * `server_id` references `servers`
 * index on `[server_id, name], unique: true`
+
+`messages`
+-----
+| column name       | data type | details                   |
+|:----------------- |:---------:|:------------------------- |
+| `id`              | integer   | not null, primary key     |
+| `body`            | string    | not null                  |
+| `author_id`       | integer   | not null, foreign key     |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
+* `author_id` references `users`
+* index on `author_id`
 
 `memberships`
 -----
