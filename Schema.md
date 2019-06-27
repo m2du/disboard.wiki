@@ -35,7 +35,7 @@ Database Schema
 `channels`
 -----
 | column name       | data type | details                   |
-| ----------------- |:---------:| ------------------------- |
+|:----------------- |:---------:|:------------------------- |
 | `id`              | integer   | not null, primary key     |
 | `name`            | string    | not null                  |
 | `server_id`       | string    | not null, foreign key     |
