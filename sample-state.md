@@ -83,11 +83,13 @@
     invites: {
       1: {
         serverId: 1,
-        url: "/jpgmUr"
+        url: "/jpgmUr",
+        expired: false
       },
       2: {
         serverId: 3,
-        url: "/mSBZZ9"
+        url: "/mSBZZ9",
+        expired: true
       },
     }
   }
