@@ -35,7 +35,7 @@ Database Schema
 | column name          | data type | details                   |
 |:-------------------- |:---------:|:------------------------- |
 | `id`                 | integer   | not null, primary key     |
-| `user1_id`           | string    | not null, foreign key     |
+| `user1_id`           | integer   | not null, foreign key     |
 | `user2_id`           | integer   | not null, foreigh key     |
 | `created_at`         | datetime  | not null                  |
 | `updated_at`         | datetime  | not null                  |
