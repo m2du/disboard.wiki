@@ -43,7 +43,7 @@ Database Schema
 * `user1_id` references `users`
 * `user2_id` references `users`
 * index on `[user1_id, user2_id], unique: true`
-* index on `[user2_id]`
+* index on `[user2_id, user1_id], unique: true`
 
 `channels`
 -----
