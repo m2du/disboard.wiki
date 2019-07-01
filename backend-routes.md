@@ -19,7 +19,7 @@
 ### `channels`
 - `GET /api/channels` - returns the channel information of all DMs of the current user
 - `GET /api/:server_id/channels` - returns the information of all channels in the server
-- `POST /api/channels/:userId` - creates a new DM channel between current user and another user 
+- `POST /api/channels/:userId` - creates a new DM channel
 - `POST /api/:server_id/channels` - creates a new channel in the server
 
 ### `messages`
