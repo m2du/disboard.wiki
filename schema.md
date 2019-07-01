@@ -36,12 +36,14 @@ Database Schema
 |:-------------------- |:---------:|:------------------------- |
 | `id`                 | integer   | not null, primary key     |
 | `user1_id`           | integer   | not null, foreign key     |
-| `user2_id`           | integer   | not null, foreigh key     |
+| `user2_id`           | integer   | not null, foreign key     |
+| `channel_id`         | integer   | not null, foreign key     |
 | `created_at`         | datetime  | not null                  |
 | `updated_at`         | datetime  | not null                  |
 
 * `user1_id` references `users`
 * `user2_id` references `users`
+* `channel_id` references `channels`
 * index on `[user1_id, user2_id], unique: true`
 * index on `[user2_id, user1_id], unique: true`
 
