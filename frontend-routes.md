@@ -14,7 +14,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/channels/:channelId`
+* `/channels/home/:channelId`
   * `ServerIndex`
   * `DMIndex`
     * `DMListItem`
