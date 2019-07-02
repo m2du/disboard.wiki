@@ -1,6 +1,6 @@
 Welcome to the Disboard wiki!
 # Disboard Design Documents
-[Disboard]()
+[Disboard Live]()
 - [MVP List](https://github.com/m2du/aA-full-stack/wiki/mvp-list)
 - [Schema](https://github.com/m2du/aA-full-stack/wiki/schema)
 - [Sample State](https://github.com/m2du/aA-full-stack/wiki/sample-state)
