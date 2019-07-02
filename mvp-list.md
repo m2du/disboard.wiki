@@ -23,11 +23,13 @@ Disboard, a Discord clone, is an instant messaging application. Users are able t
   - Users can edit the names of channels
   - Users can start direct messages with other users in their servers
 
-### 5. Messages (7/10/2019, 2 days)
+### 5. Messages (7/10/2019, 1 day)
   - Users can see a list of messages within channels
   - Users can send new messages
   - Users can edit their own messages
   - Users can delete their own messages
-  - Messages will be updated in real-time
 
-### 6. Production README (7/12/2019, 0.5 days)
+### 6. Live chat (7/11/2019, 1 day)
+  - Messages will update in real-time using websockets
+
+### 7. Production README (7/12/2019, 0.5 days)
