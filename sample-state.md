@@ -128,6 +128,16 @@
         expired: true
       },
     }
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    signup: ['E-mail is already taken'],
+    login: ['Invalid username/password']
+  },
+  session: {
+    currentUserId: 1
   }
 }
 ```
