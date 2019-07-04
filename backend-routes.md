@@ -12,9 +12,12 @@
 - `GET /api/users` - returns the information of all users in servers with the current user
 - `POST /api/users` - sign up
 
-### `servers`
-- `GET /api/servers` - returns the information of all servers the current user has joined
-- `POST /api/servers` - creates a new server owned by the current user
+### `guilds`
+- `GET /api/users/:user_id/guilds` - returns the information of all guilds the current user has joined
+- `POST /api/users/:user_id/guilds` - creates a new guild owned by the current user
+- `GET /api/users/:user_id/guilds/:id` - returns information of a specific guild the user has joined
+- `PATCH /api/users/:user_id/guilds/:id` - edits information of a specific guild if the user is the owner
+- `DELETE /api/users/:user_id/guilds/:id` - deletes the guild if the user is the owner
 
 ### `channels`
 - `GET /api/channels` - returns the channel information of all DMs of the current user
