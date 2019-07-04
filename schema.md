@@ -17,7 +17,7 @@ Database Schema
 * index on `[username, tag], unique: true`
 * index on `session_token, unique: true`
 
-`servers`
+`guilds`
 -----
 | column name          | data type | details                   |
 |:-------------------- |:---------:|:------------------------- |
@@ -30,7 +30,7 @@ Database Schema
 * `owner_id` references `users`
 * index on `name, unique: true`
 
-`private_servers`
+`private_guilds`
 -----
 | column name          | data type | details                   |
 |:-------------------- |:---------:|:------------------------- |
@@ -53,12 +53,12 @@ Database Schema
 |:----------------- |:---------:|:------------------------- |
 | `id`              | integer   | not null, primary key     |
 | `name`            | string    | not null                  |
-| `server_id`       | string    | not null, foreign key     |
+| `guild_id`       | string    | not null, foreign key     |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-* `server_id` references `servers`
-* index on `[server_id, name], unique: true`
+* `guild_id` references `guilds`
+* index on `[guild_id, name], unique: true`
 
 `messages`
 -----
@@ -81,25 +81,25 @@ Database Schema
 | column name       | data type | details                   |
 |:----------------- |:---------:|:------------------------- |
 | `id`              | integer   | not null, primary key     |
-| `server_id`       | integer   | not null, foreign key     |
+| `guild_id`       | integer   | not null, foreign key     |
 | `user_id`         | integer   | not null, foreign key     |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-* `server_id` references `servers`
+* `guild_id` references `guilds`
 * `user_id` references `users`
-* index on `[user_id, server_id], unique: true`
+* index on `[user_id, guild_id], unique: true`
 
 `invites`
 -----
 | column name       | data type | details                   |
 |:----------------- |:---------:|:------------------------- |
 | `id`              | integer   | not null, primary key     |
-| `server_id`       | integer   | not null, foreign key     |
+| `guild_id`       | integer   | not null, foreign key     |
 | `url`             | string    | not null, indexed, unique |
 | `expired`         | boolean   | not null, default: false  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-* `server_id` references `servers`
+* `guild_id` references `guilds`
 * index on `url, unique: true`
